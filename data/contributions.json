@@ -1,17 +1,17 @@
 {
   "username": "Abhinaav2003",
-  "generated_at": "2026-11-30T19:09:42Z",
+  "generated_at": "2026-12-02T02:24:45Z",
   "range": {
     "start": "2025-11-30",
-    "end": "2026-11-30"
+    "end": "2026-12-02"
   },
   "total_contributions": 869,
   "active_days": 123,
   "avg_per_active_day": 7.1,
   "current_streak": {
-    "length": 1,
-    "start": "2026-11-30",
-    "end": "2026-11-30"
+    "length": 0,
+    "start": null,
+    "end": null
   },
   "longest_streak": {
     "length": 17,
@@ -74,6 +74,10 @@
     {
       "month": "2026-11",
       "total": 11
+    },
+    {
+      "month": "2026-12",
+      "total": 0
     }
   ],
   "days": [
@@ -1540,6 +1544,14 @@
     {
       "date": "2026-11-30",
       "count": 2
+    },
+    {
+      "date": "2026-12-01",
+      "count": 0
+    },
+    {
+      "date": "2026-12-02",
+      "count": 0
     }
   ]
 }
